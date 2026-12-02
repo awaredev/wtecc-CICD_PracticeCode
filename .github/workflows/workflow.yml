@@ -1,5 +1,5 @@
 name: CI workflow
-on:
+on: fff
   push:
     branches: ["main"]
   pull_request: 
